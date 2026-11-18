@@ -1,0 +1,55 @@
+{
+  "model_name": "RandomForest_ClassBalanced",
+  "evaluation_timestamp": "2026-11-14T18:51:54.563903+00:00",
+  "n_samples": 1370,
+  "accuracy": 0.7328467153284671,
+  "macro_precision": 0.5553461044784936,
+  "macro_recall": 0.5311494040944139,
+  "macro_f1": 0.5268212033021165,
+  "weighted_f1": 0.6963820229344228,
+  "false_positive_rate": 0.8402555910543131,
+  "false_negative_rate": 0.09744560075685904,
+  "true_negative_rate": 0.1597444089456869,
+  "true_positive_rate": 0.902554399243141,
+  "roc_auc": 0.4521356180159049,
+  "pr_auc": 0.762196124513661,
+  "class_metrics": {
+    "healthy_class_0": {
+      "precision": 0.32679738562091504,
+      "recall": 0.1597444089456869,
+      "f1": 0.2145922746781116,
+      "support": 313
+    },
+    "damaged_class_1": {
+      "precision": 0.7838948233360723,
+      "recall": 0.902554399243141,
+      "f1": 0.8390501319261213,
+      "support": 1057
+    }
+  },
+  "confusion_matrix": {
+    "TN": 50,
+    "FP": 263,
+    "FN": 103,
+    "TP": 954,
+    "matrix": [
+      [
+        50,
+        263
+      ],
+      [
+        103,
+        954
+      ]
+    ]
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n Healthy (0)       0.33      0.16      0.21       313\n Damaged (1)       0.78      0.90      0.84      1057\n\n    accuracy                           0.73      1370\n   macro avg       0.56      0.53      0.53      1370\nweighted avg       0.68      0.73      0.70      1370\n",
+  "metadata": {
+    "model_name": "RandomForest_ClassBalanced",
+    "role": "Primary Research Model",
+    "n_train_runs": 40,
+    "n_test_runs": 10,
+    "n_test_windows": 1370,
+    "model_size_mb": 38.70627689361572
+  }
+}

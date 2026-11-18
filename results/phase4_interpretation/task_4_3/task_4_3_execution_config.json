@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-11-14T20:13:12.910811+00:00",
+  "task": "Phase 4 - Task 4.3: Random Forest Feature Importance & Explainability",
+  "model_path": "/home/dear_asutosh/Dissertation/Cloud-Based-Digital-Twin-SHM/results/phase2_rf_baseline/models/rf_reproduced_protocol_b_cb.joblib",
+  "n_trees_total": 300,
+  "n_features": 288,
+  "n_test_windows": 1370,
+  "shap_configuration": {
+    "algorithm": "Exact Lundberg TreeSHAP (Algorithm 1)",
+    "representative_sample_size": 30,
+    "n_trees_sample": 50,
+    "n_trees_diagnostic_cases": 100,
+    "mean_base_value": 0.49937431394072446
+  },
+  "pfi_configuration": {
+    "n_repeats": 5,
+    "random_state": 42,
+    "primary_metric": "f1_macro",
+    "secondary_metric": "balanced_accuracy",
+    "n_jobs": -1
+  },
+  "generated_csv_files": [
+    "gini_feature_importance.csv",
+    "gini_sensor_importance.csv",
+    "gini_feature_type_importance.csv",
+    "shap_global_importance.csv",
+    "permutation_importance.csv",
+    "importance_method_comparison.csv"
+  ],
+  "generated_figures": [
+    "figure_18_gini_feature_and_sensor_importance.png",
+    "figure_19_shap_global_summary_and_distributions.png",
+    "figure_20_pfi_vs_gini_method_comparison.png",
+    "figure_21_ds4_false_negative_shap_explanations.png"
+  ]
+}

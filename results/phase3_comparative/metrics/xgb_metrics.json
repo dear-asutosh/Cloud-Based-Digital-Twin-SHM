@@ -1,0 +1,122 @@
+{
+  "model_name": "XGBoost",
+  "accuracy": 0.7861313868613139,
+  "macro_precision": 0.7243730857580398,
+  "macro_recall": 0.5566858400258735,
+  "macro_f1": 0.549408374688921,
+  "class_metrics": {
+    "healthy": {
+      "precision": 0.65625,
+      "recall": 0.134185303514377,
+      "f1": 0.22281167108753316
+    },
+    "damaged": {
+      "precision": 0.7924961715160797,
+      "recall": 0.97918637653737,
+      "f1": 0.8760050782903089
+    }
+  },
+  "confusion_matrix": {
+    "TN": 42,
+    "FP": 271,
+    "FN": 22,
+    "TP": 1035,
+    "matrix": [
+      [
+        42,
+        271
+      ],
+      [
+        22,
+        1035
+      ]
+    ]
+  },
+  "false_positive_rate": 0.865814696485623,
+  "false_negative_rate": 0.020813623462630087,
+  "roc_auc": 0.5215979881574532,
+  "pr_auc": 0.7888966661493473,
+  "computational_benchmarks": {
+    "training_time_sec": 1.2734367847442627,
+    "model_size_joblib_mb": 0.1663045883178711,
+    "model_size_json_mb": 0.1994314193725586,
+    "load_time_joblib_sec": 0.0013709068298339844,
+    "load_time_json_sec": 0.0048868656158447266,
+    "single_sample_latency_mean_ms": 0.25806890495005064,
+    "single_sample_latency_median_ms": 0.2075709999189712,
+    "batch_latency_total_ms": 0.7347529972321354,
+    "batch_latency_per_sample_ms": 0.0005363160563738214
+  },
+  "group_isolated_cv": {
+    "folds": [
+      {
+        "fold": 0,
+        "n_core_runs": 32,
+        "n_val_runs": 8,
+        "n_core_windows": 8957,
+        "n_val_windows": 1975,
+        "best_iteration": 0
+      },
+      {
+        "fold": 1,
+        "n_core_runs": 32,
+        "n_val_runs": 8,
+        "n_core_windows": 8566,
+        "n_val_windows": 2366,
+        "best_iteration": 102
+      },
+      {
+        "fold": 2,
+        "n_core_runs": 32,
+        "n_val_runs": 8,
+        "n_core_windows": 8954,
+        "n_val_windows": 1978,
+        "best_iteration": 0
+      },
+      {
+        "fold": 3,
+        "n_core_runs": 32,
+        "n_val_runs": 8,
+        "n_core_windows": 8945,
+        "n_val_windows": 1987,
+        "best_iteration": 147
+      },
+      {
+        "fold": 4,
+        "n_core_runs": 32,
+        "n_val_runs": 8,
+        "n_core_windows": 8306,
+        "n_val_windows": 2626,
+        "best_iteration": 1
+      }
+    ],
+    "mean_f1_by_rounds": {
+      "25": 0.445277828473735,
+      "50": 0.45014585695826026,
+      "75": 0.4596242308447243,
+      "100": 0.47018157186281045,
+      "125": 0.4751130572960599,
+      "150": 0.47435510308940376
+    },
+    "mean_acc_by_rounds": {
+      "25": 0.8042623623758824,
+      "50": 0.7987312397879665,
+      "75": 0.7944973417909039,
+      "100": 0.7913548838373576,
+      "125": 0.787184538705141,
+      "150": 0.7852048253530077
+    },
+    "selected_rounds": 100
+  },
+  "historical_model_audit": {
+    "artifact_path": "/home/dear_asutosh/Dissertation/Cloud-Based-Digital-Twin-SHM/ML_Experiments/outputs/models/xgb_binary_protocol_b.joblib",
+    "best_iteration": 0,
+    "best_score": 0.7084719703770891,
+    "num_boosted_rounds": 31,
+    "n_estimators": 400,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "early_stopping_rounds": 30,
+    "evals_history_length": 31
+  }
+}

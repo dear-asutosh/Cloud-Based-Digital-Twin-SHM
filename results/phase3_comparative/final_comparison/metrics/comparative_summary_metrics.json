@@ -1,0 +1,377 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-14T18:51:54.618397+00:00",
+    "protocol": "Protocol B Locked Benchmark",
+    "n_train_runs": 40,
+    "n_test_runs": 10,
+    "n_test_windows": 1370
+  },
+  "models": {
+    "RandomForest_ClassBalanced": {
+      "model_name": "RandomForest_ClassBalanced",
+      "evaluation_timestamp": "2026-11-14T18:51:54.563903+00:00",
+      "n_samples": 1370,
+      "accuracy": 0.7328467153284671,
+      "macro_precision": 0.5553461044784936,
+      "macro_recall": 0.5311494040944139,
+      "macro_f1": 0.5268212033021165,
+      "weighted_f1": 0.6963820229344228,
+      "false_positive_rate": 0.8402555910543131,
+      "false_negative_rate": 0.09744560075685904,
+      "true_negative_rate": 0.1597444089456869,
+      "true_positive_rate": 0.902554399243141,
+      "roc_auc": 0.4521356180159049,
+      "pr_auc": 0.762196124513661,
+      "class_metrics": {
+        "healthy_class_0": {
+          "precision": 0.32679738562091504,
+          "recall": 0.1597444089456869,
+          "f1": 0.2145922746781116,
+          "support": 313
+        },
+        "damaged_class_1": {
+          "precision": 0.7838948233360723,
+          "recall": 0.902554399243141,
+          "f1": 0.8390501319261213,
+          "support": 1057
+        }
+      },
+      "confusion_matrix": {
+        "TN": 50,
+        "FP": 263,
+        "FN": 103,
+        "TP": 954,
+        "matrix": [
+          [
+            50,
+            263
+          ],
+          [
+            103,
+            954
+          ]
+        ]
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n Healthy (0)       0.33      0.16      0.21       313\n Damaged (1)       0.78      0.90      0.84      1057\n\n    accuracy                           0.73      1370\n   macro avg       0.56      0.53      0.53      1370\nweighted avg       0.68      0.73      0.70      1370\n",
+      "metadata": {
+        "model_name": "RandomForest_ClassBalanced",
+        "role": "Primary Research Model",
+        "n_train_runs": 40,
+        "n_test_runs": 10,
+        "n_test_windows": 1370,
+        "model_size_mb": 38.70627689361572
+      }
+    },
+    "SVM_RBF": {
+      "model_name": "SVM_RBF",
+      "evaluation_timestamp": "2026-11-14T18:51:54.581167+00:00",
+      "n_samples": 1370,
+      "accuracy": 0.6197080291970803,
+      "macro_precision": 0.5406444456977422,
+      "macro_recall": 0.5522788892549593,
+      "macro_f1": 0.5363139633310141,
+      "weighted_f1": 0.6431042989667339,
+      "false_positive_rate": 0.5718849840255591,
+      "false_negative_rate": 0.32355723746452225,
+      "true_negative_rate": 0.4281150159744409,
+      "true_positive_rate": 0.6764427625354777,
+      "roc_auc": 0.5848247345401568,
+      "pr_auc": 0.8195857883884782,
+      "class_metrics": {
+        "healthy_class_0": {
+          "precision": 0.2815126050420168,
+          "recall": 0.4281150159744409,
+          "f1": 0.3396704689480355,
+          "support": 313
+        },
+        "damaged_class_1": {
+          "precision": 0.7997762863534675,
+          "recall": 0.6764427625354777,
+          "f1": 0.7329574577139928,
+          "support": 1057
+        }
+      },
+      "confusion_matrix": {
+        "TN": 134,
+        "FP": 179,
+        "FN": 342,
+        "TP": 715,
+        "matrix": [
+          [
+            134,
+            179
+          ],
+          [
+            342,
+            715
+          ]
+        ]
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n Healthy (0)       0.28      0.43      0.34       313\n Damaged (1)       0.80      0.68      0.73      1057\n\n    accuracy                           0.62      1370\n   macro avg       0.54      0.55      0.54      1370\nweighted avg       0.68      0.62      0.64      1370\n",
+      "metadata": {
+        "model_name": "SVM_RBF",
+        "role": "Comparative Model 1",
+        "n_train_runs": 40,
+        "n_test_runs": 10,
+        "n_test_windows": 1370,
+        "model_size_mb": 18.0983247756958
+      }
+    },
+    "XGBoost": {
+      "model_name": "XGBoost",
+      "evaluation_timestamp": "2026-11-14T18:51:54.598407+00:00",
+      "n_samples": 1370,
+      "accuracy": 0.7861313868613139,
+      "macro_precision": 0.7243730857580398,
+      "macro_recall": 0.5566858400258735,
+      "macro_f1": 0.549408374688921,
+      "weighted_f1": 0.7267718400023754,
+      "false_positive_rate": 0.865814696485623,
+      "false_negative_rate": 0.020813623462630087,
+      "true_negative_rate": 0.134185303514377,
+      "true_positive_rate": 0.97918637653737,
+      "roc_auc": 0.5215979881574532,
+      "pr_auc": 0.7888966661493473,
+      "class_metrics": {
+        "healthy_class_0": {
+          "precision": 0.65625,
+          "recall": 0.134185303514377,
+          "f1": 0.22281167108753316,
+          "support": 313
+        },
+        "damaged_class_1": {
+          "precision": 0.7924961715160797,
+          "recall": 0.97918637653737,
+          "f1": 0.8760050782903089,
+          "support": 1057
+        }
+      },
+      "confusion_matrix": {
+        "TN": 42,
+        "FP": 271,
+        "FN": 22,
+        "TP": 1035,
+        "matrix": [
+          [
+            42,
+            271
+          ],
+          [
+            22,
+            1035
+          ]
+        ]
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n Healthy (0)       0.66      0.13      0.22       313\n Damaged (1)       0.79      0.98      0.88      1057\n\n    accuracy                           0.79      1370\n   macro avg       0.72      0.56      0.55      1370\nweighted avg       0.76      0.79      0.73      1370\n",
+      "metadata": {
+        "model_name": "XGBoost",
+        "role": "Comparative Model 2",
+        "n_train_runs": 40,
+        "n_test_runs": 10,
+        "n_test_windows": 1370,
+        "model_size_mb": 0.1663045883178711
+      }
+    },
+    "RandomForest_RunBalanced": {
+      "model_name": "RandomForest_RunBalanced",
+      "evaluation_timestamp": "2026-11-14T18:51:54.615456+00:00",
+      "n_samples": 1370,
+      "accuracy": 0.7291970802919708,
+      "macro_precision": 0.5407993105918166,
+      "macro_recall": 0.5220377764545506,
+      "macro_f1": 0.514536585738587,
+      "weighted_f1": 0.6898465834858071,
+      "false_positive_rate": 0.8594249201277955,
+      "false_negative_rate": 0.09649952696310313,
+      "true_negative_rate": 0.14057507987220447,
+      "true_positive_rate": 0.9035004730368968,
+      "roc_auc": 0.4507482446250616,
+      "pr_auc": 0.7598853706997937,
+      "class_metrics": {
+        "healthy_class_0": {
+          "precision": 0.3013698630136986,
+          "recall": 0.14057507987220447,
+          "f1": 0.19172113289760348,
+          "support": 313
+        },
+        "damaged_class_1": {
+          "precision": 0.7802287581699346,
+          "recall": 0.9035004730368968,
+          "f1": 0.8373520385795704,
+          "support": 1057
+        }
+      },
+      "confusion_matrix": {
+        "TN": 44,
+        "FP": 269,
+        "FN": 102,
+        "TP": 955,
+        "matrix": [
+          [
+            44,
+            269
+          ],
+          [
+            102,
+            955
+          ]
+        ]
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n Healthy (0)       0.30      0.14      0.19       313\n Damaged (1)       0.78      0.90      0.84      1057\n\n    accuracy                           0.73      1370\n   macro avg       0.54      0.52      0.51      1370\nweighted avg       0.67      0.73      0.69      1370\n",
+      "metadata": {
+        "model_name": "RandomForest_RunBalanced",
+        "role": "Supplementary Baseline",
+        "n_train_runs": 40,
+        "n_test_runs": 10,
+        "n_test_windows": 1370,
+        "model_size_mb": 39.663445472717285
+      }
+    }
+  },
+  "benchmarks": {
+    "RandomForest_ClassBalanced": {
+      "model_size_mb": 38.70627689361572,
+      "single_window_latency_ms": {
+        "model_only": {
+          "mean": 36.538119395961985,
+          "median": 35.3832170003443,
+          "std": 3.7324540667952126,
+          "min": 33.3421030009049,
+          "max": 59.47356699471129
+        },
+        "full_pipeline": {
+          "mean": 36.40200378402369,
+          "median": 35.4717985028401,
+          "std": 3.1758245314230145,
+          "min": 33.15550099796383,
+          "max": 59.034338999481406
+        }
+      },
+      "batch_latency_ms": {
+        "batch_size": 1370,
+        "model_only": {
+          "total_mean": 44.716478020563954,
+          "total_median": 45.121742001356324,
+          "per_sample_mean": 0.032639764978513834,
+          "per_sample_median": 0.0329355781031798,
+          "total_std": 3.2224369875406866
+        },
+        "full_pipeline": {
+          "total_mean": 47.112849979894236,
+          "total_median": 46.506319999025436,
+          "per_sample_mean": 0.03438894159116367,
+          "per_sample_median": 0.03394621897739083,
+          "total_std": 5.469553580342427
+        }
+      }
+    },
+    "SVM_RBF": {
+      "model_size_mb": 18.0983247756958,
+      "single_window_latency_ms": {
+        "model_only": {
+          "mean": 1.540639860133524,
+          "median": 1.492630999564426,
+          "std": 0.20422358304088778,
+          "min": 1.1712349951267242,
+          "max": 2.5438110023969784
+        },
+        "full_pipeline": {
+          "mean": 1.7602769018849358,
+          "median": 1.7126554994320031,
+          "std": 0.24516503706560908,
+          "min": 1.3695089946850203,
+          "max": 3.670072001114022
+        }
+      },
+      "batch_latency_ms": {
+        "batch_size": 1370,
+        "model_only": {
+          "total_mean": 1830.0918870601163,
+          "total_median": 1809.075336001115,
+          "per_sample_mean": 1.3358334942044645,
+          "per_sample_median": 1.3204929459862154,
+          "total_std": 54.41983924116852
+        },
+        "full_pipeline": {
+          "total_mean": 1795.2007023604529,
+          "total_median": 1774.9665294977603,
+          "per_sample_mean": 1.310365476175513,
+          "per_sample_median": 1.2955960069326717,
+          "total_std": 79.18228560938354
+        }
+      }
+    },
+    "XGBoost": {
+      "model_size_mb": 0.1663045883178711,
+      "single_window_latency_ms": {
+        "model_only": {
+          "mean": 0.2358236338623101,
+          "median": 0.20685949857579544,
+          "std": 0.11868965590253282,
+          "min": 0.1943359966389835,
+          "max": 1.5725810008007102
+        },
+        "full_pipeline": {
+          "mean": 0.4080239018512657,
+          "median": 0.3560854966053739,
+          "std": 0.1923572500742521,
+          "min": 0.33684499794617295,
+          "max": 2.174435001506936
+        }
+      },
+      "batch_latency_ms": {
+        "batch_size": 1370,
+        "model_only": {
+          "total_mean": 0.8354382401739713,
+          "total_median": 0.700479002262,
+          "per_sample_mean": 0.0006098089344335557,
+          "per_sample_median": 0.0005112985417970803,
+          "total_std": 0.398809129193423
+        },
+        "full_pipeline": {
+          "total_mean": 1.970263719704235,
+          "total_median": 1.8075744992529508,
+          "per_sample_mean": 0.0014381487005140402,
+          "per_sample_median": 0.001319397444710183,
+          "total_std": 0.5789973687321015
+        }
+      }
+    },
+    "RandomForest_RunBalanced": {
+      "model_size_mb": 39.663445472717285,
+      "single_window_latency_ms": {
+        "model_only": {
+          "mean": 35.96048102377972,
+          "median": 35.398501000599936,
+          "std": 2.521780261021678,
+          "min": 27.672986005200073,
+          "max": 56.77497400029097
+        },
+        "full_pipeline": {
+          "mean": 35.96456933821901,
+          "median": 35.481823004374746,
+          "std": 2.1374860465182612,
+          "min": 33.43315399979474,
+          "max": 48.22951000096509
+        }
+      },
+      "batch_latency_ms": {
+        "batch_size": 1370,
+        "model_only": {
+          "total_mean": 45.822598039521836,
+          "total_median": 44.918539500940824,
+          "per_sample_mean": 0.03344715185366557,
+          "per_sample_median": 0.032787255110175786,
+          "total_std": 5.259190228049939
+        },
+        "full_pipeline": {
+          "total_mean": 45.73217625977122,
+          "total_median": 46.399869501328794,
+          "per_sample_mean": 0.033381150554577535,
+          "per_sample_median": 0.033868517884181604,
+          "total_std": 2.7651519307256134
+        }
+      }
+    }
+  }
+}

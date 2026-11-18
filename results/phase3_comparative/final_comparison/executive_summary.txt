@@ -1,0 +1,34 @@
+================================================================================
+PHASE 3: THREE-MODEL COMPARATIVE STUDY — EXECUTIVE SUMMARY
+================================================================================
+Generated at: 2026-11-14T18:51:54.619796+00:00
+Protocol: Protocol B (40 Train Runs / 10 Independent Test Runs)
+Evaluated Models:
+  1. Random Forest (ClassBalanced) [Primary Research Model]
+  2. SVM with RBF Kernel [Comparative Model 1]
+  3. XGBoost [Comparative Model 2]
+  4. Random Forest (RunBalanced) [Supplementary Baseline]
+
+CORE CLASSIFICATION METRICS:
+| Model | Accuracy (%) | Macro-F1 (%) | Healthy Recall (%) | Healthy FPR (%) | Damaged Recall (%) | Damaged FNR (%) | ROC-AUC | PR-AUC |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **RandomForest_ClassBalanced** | 73.28% | 52.68% | 15.97% | 84.03% | 90.26% | 9.74% | 0.4521 | 0.7622 |
+| **SVM_RBF** | 61.97% | 53.63% | 42.81% | 57.19% | 67.64% | 32.36% | 0.5848 | 0.8196 |
+| **XGBoost** | 78.61% | 54.94% | 13.42% | 86.58% | 97.92% | 2.08% | 0.5216 | 0.7889 |
+| **RandomForest_RunBalanced** | 72.92% | 51.45% | 14.06% | 85.94% | 90.35% | 9.65% | 0.4507 | 0.7599 |
+
+KEY FINDINGS & SHM OPERATIONAL TRADE-OFFS:
+1. Accuracy vs False Alarm Trade-off:
+   - Tree ensembles (Random Forest & XGBoost) achieve higher global accuracy (73.28% and 78.61%)
+     due to high prevalence of damaged windows (77.2%). However, both suffer high False Alarm Rates
+     on healthy structures (84.03% FPR for RF, 86.58% FPR for XGBoost).
+   - SVM (RBF) achieves the best operational balance for false alarm reduction (57.19% FPR,
+     42.81% Healthy Recall), but incurs higher missed damage rate (32.36% FNR).
+2. Life-Critical Damage Detection Sensitivity:
+   - XGBoost achieves superior damage sensitivity (97.92% Damaged Recall, only 22 missed out of 1,057).
+   - Random Forest achieves 90.26% Damaged Recall (103 missed out of 1,057).
+3. Computational Efficiency & Digital Twin Latency:
+   - XGBoost is the fastest and most compact: 0.17 MB artifact, 0.36 ms single-window latency.
+   - SVM (RBF) requires 18.1 MB and executes single samples in 1.71 ms, but scales quadratically in batch (1.77s).
+   - Random Forest requires 38.7 MB and executes single samples in 35.47 ms.
+================================================================================

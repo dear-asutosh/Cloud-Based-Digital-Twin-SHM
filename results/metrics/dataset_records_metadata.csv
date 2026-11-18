@@ -1,0 +1,51 @@
+test_id,damage_state,date,duration_sec,mvs_direction,mvs_mode,mvs_position,sample_rate,temperature,train_passing,wind_range,mvs_coords,has_acceleration,acc_sensor_count,acc_total_channels,acc_points_per_channel,has_strain,strain_sensor_count,strain_total_channels,strain_points_per_channel
+MVS_P1_DS1_SM_Y_01,DS1,2020-09-23,622.2,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,12,No,High,"[[7.5, 0.0, 0.6]]",True,59,76,62221,True,15,15,62221
+MVS_P1_DS1_SM_Z_01,DS1,2020-09-23,623.83,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,12,Yes,High,"[[7.5, 0.0, 0.6]]",True,59,76,62384,True,15,15,62384
+MVS_P1_DS2_SM_Y_01,DS2,2020-09-23,624.57,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,10,No,High,"[[7.5, 0.0, 0.6]]",True,59,76,62458,True,15,15,62458
+MVS_P1_DS2_SM_Z_01,DS2,2020-09-23,623.57,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,10,No,High,"[[7.5, 0.0, 0.6]]",True,59,76,62358,True,15,15,62358
+MVS_P1_DS3_SM_Y_01,DS3,2020-09-23,624.18,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,10,No,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62419,True,15,15,62419
+MVS_P1_DS3_SM_Z_01,DS3,2020-09-23,623.06,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,10,Yes,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62307,True,15,15,62307
+MVS_P1_DS4_SM_Y_01,DS4,2020-09-23,621.85,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,10,No,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62186,True,15,15,62186
+MVS_P1_DS4_SM_Z_01,DS4,2020-09-23,623.73,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,10,Yes,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62374,True,15,15,62374
+MVS_P1_DS5_SM_Y_01,DS5,2020-09-24,621.47,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,9,No,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62148,True,15,15,62148
+MVS_P1_DS5_SM_Z_01,DS5,2020-09-24,622.97,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,9,Yes,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62298,True,15,15,62298
+MVS_P1_DS6_SM_Y_01,DS6,2020-09-24,622.09,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,11,Yes,Medium,"[[7.5, 0.0, 0.6]]",True,59,76,62210,True,15,15,62210
+MVS_P1_DS6_SM_Z_01,DS6,2020-09-24,622.34,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,11,Yes,Medium,"[[7.5, 0.0, 0.6]]",True,59,76,62235,True,15,15,62235
+MVS_P1_DS7_SM_Y_01,DS7,2020-09-24,621.83,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,12,No,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62184,True,15,15,62184
+MVS_P1_DS7_SM_Z_01,DS7,2020-09-24,622.58,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,12,Yes,Medium,"[[7.5, 0.0, 0.6]]",True,59,76,62259,True,15,15,62259
+MVS_P1_DS8_SM_Y_01,DS8,2020-09-24,620.67,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,15,No,Medium,"[[7.5, 0.0, 0.6]]",True,59,76,62068,True,15,15,62068
+MVS_P1_DS8_SM_Z_01,DS8,2020-09-24,622.54,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,15,No,Medium,"[[7.5, 0.0, 0.6]]",True,59,76,62255,True,15,15,62255
+MVS_P1_UDS_SM_Y_01,UDS,2020-09-23,621.46,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,15,No,Medium,"[[7.5, 0.0, 0.6]]",True,59,76,62147,True,15,15,62147
+MVS_P1_UDS_SM_Y_02,UDS,2020-09-22,616.8,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P1,100,11,Yes,Low,"[[7.5, 0.0, 0.6]]",True,59,76,61681,True,15,15,61681
+MVS_P1_UDS_SM_Z_01,UDS,2020-09-23,624.09,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,15,No,Medium,"[[7.5, 0.0, 0.6]]",True,59,76,62410,True,15,15,62410
+MVS_P1_UDS_SM_Z_02,UDS,2020-09-22,625.3,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P1,100,11,Yes,Low,"[[7.5, 0.0, 0.6]]",True,59,76,62531,True,15,15,62531
+MVS_P2_DS1_NM_Z_01,DS1,2020-09-27,949.07,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,14,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,94908,True,15,15,94908
+MVS_P2_DS1_SM_Y_01,DS1,2020-09-27,644.32,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,14,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,64433,True,15,15,64433
+MVS_P2_DS1_SM_Z_01,DS1,2020-09-27,623.7,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,14,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62371,True,15,15,62371
+MVS_P2_DS2_NM_Z_01,DS2,2020-09-28,948.52,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,94853,True,15,15,94853
+MVS_P2_DS2_SM_Y_01,DS2,2020-09-28,622.14,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,16,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62215,True,15,15,62215
+MVS_P2_DS2_SM_Z_01,DS2,2020-09-28,623.77,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,15,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62378,True,15,15,62378
+MVS_P2_DS3_NM_Z_01,DS3,2020-09-28,951.51,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,21,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,95152,True,15,15,95152
+MVS_P2_DS3_SM_Y_01,DS3,2020-09-28,623.01,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,20,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62302,True,15,15,62302
+MVS_P2_DS3_SM_Z_01,DS3,2020-09-28,626.76,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,21,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62677,True,15,15,62677
+MVS_P2_DS4_NM_Z_01,DS4,2020-09-28,950.76,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,22,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,95077,True,15,15,95077
+MVS_P2_DS4_SM_Y_01,DS4,2020-09-28,623.13,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,19,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62314,True,15,15,62314
+MVS_P2_DS4_SM_Z_01,DS4,2020-09-28,623.13,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,21,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62314,True,15,15,62314
+MVS_P2_DS5_NM_Z_01,DS5,2020-09-27,948.21,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,94822,True,15,15,94822
+MVS_P2_DS5_SM_Y_01,DS5,2020-09-27,623.71,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62372,True,15,15,62372
+MVS_P2_DS5_SM_Z_01,DS5,2020-09-27,623.59,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62360,True,15,15,62360
+MVS_P2_DS6_NM_Z_01,DS6,2020-09-27,952.08,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,95209,True,15,15,95209
+MVS_P2_DS6_SM_Y_01,DS6,2020-09-27,622.58,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62259,True,15,15,62259
+MVS_P2_DS6_SM_Z_01,DS6,2020-09-27,623.95,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,13,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62396,True,15,15,62396
+MVS_P2_DS7_NM_Z_01,DS7,2020-09-27,948.08,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,13,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,94809,True,15,15,94809
+MVS_P2_DS7_SM_Y_01,DS7,2020-09-27,627.08,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62709,True,15,15,62709
+MVS_P2_DS7_SM_Z_01,DS7,2020-09-27,625.33,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,13,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62534,True,15,15,62534
+MVS_P2_DS8_NM_Z_01,DS8,2020-09-27,952.85,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,11,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,95286,True,15,15,95286
+MVS_P2_DS8_SM_Y_01,DS8,2020-09-27,623.1,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,12,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62311,True,15,15,62311
+MVS_P2_DS8_SM_Z_01,DS8,2020-09-27,625.23,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,12,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62524,True,15,15,62524
+MVS_P2_UDS_NM_Z_01,UDS,2020-09-27,947.09,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,94710,True,15,15,94710
+MVS_P2_UDS_NM_Z_02,UDS,2020-09-22,948.06,Vertical (global CSYS Z-direction),Noise mode,Position P2,100,10,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,94807,True,15,15,94807
+MVS_P2_UDS_SM_Y_01,UDS,2020-09-27,623.85,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,14,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62386,True,15,15,62386
+MVS_P2_UDS_SM_Y_02,UDS,2020-09-22,625.19,Horizontal lateral (global CSYS Y-direction),Sweep mode (sine),Position P2,100,10,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62520,True,15,15,62520
+MVS_P2_UDS_SM_Z_01,UDS,2020-09-27,623.34,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,13,No,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62335,True,15,15,62335
+MVS_P2_UDS_SM_Z_02,UDS,2020-09-22,623.81,Vertical (global CSYS Z-direction),Sweep mode (sine),Position P2,100,10,Yes,Low,"[[0.0, 0.0, 0.6]]",True,59,76,62382,True,15,15,62382

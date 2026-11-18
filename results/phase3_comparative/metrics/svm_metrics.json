@@ -1,0 +1,48 @@
+{
+  "model_name": "SVM_RBF",
+  "accuracy": 0.6197080291970803,
+  "precision_macro": 0.5406444456977422,
+  "recall_macro": 0.5522788892549593,
+  "f1_macro": 0.5363139633310141,
+  "class_metrics": {
+    "healthy": {
+      "precision": 0.2815126050420168,
+      "recall": 0.4281150159744409,
+      "f1": 0.3396704689480355
+    },
+    "damaged": {
+      "precision": 0.7997762863534675,
+      "recall": 0.6764427625354777,
+      "f1": 0.7329574577139928
+    }
+  },
+  "confusion_matrix": {
+    "TN": 134,
+    "FP": 179,
+    "FN": 342,
+    "TP": 715,
+    "matrix": [
+      [
+        134,
+        179
+      ],
+      [
+        342,
+        715
+      ]
+    ]
+  },
+  "false_positive_rate": 0.5718849840255591,
+  "false_negative_rate": 0.32355723746452225,
+  "roc_auc": 0.5848247345401568,
+  "pr_auc": 0.8195857883884782,
+  "benchmarks": {
+    "training_time_sec": 10.057323217391968,
+    "model_size_mb": 18.0983247756958,
+    "load_time_sec": 0.003706216812133789,
+    "single_sample_latency_mean_ms": 1.4824035353012732,
+    "single_sample_latency_median_ms": 1.4663104993815068,
+    "batch_latency_total_ms": 1577.508404996479,
+    "batch_latency_per_sample_ms": 1.1514659890485248
+  }
+}
