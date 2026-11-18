@@ -1,0 +1,67 @@
+# ===== Python Bytecode =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.egg-info/
+*.egg
+# ===== Node / Web Dashboard =====
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/vite.config.js.timestamp*
+
+# ===== Large Binary Telemetry & Feature Caches =====
+Development/backend/protocol_b_test_telemetry.npz
+results/features/*.npz
+
+# ===== Unrelated Documents =====
+Documents/*.pptx
+
+# ===== Virtual Environments =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Jupyter / IPython =====
+.ipynb_checkpoints/
+profile_default/
+
+# ===== Dataset (large binary — do not track) =====
+Dataset/*.h5
+Dataset/*.csv
+
+# ===== Generated Outputs (regenerable) =====
+ML_Experiments/outputs/figures/
+ML_Experiments/outputs/metrics/
+ML_Experiments/outputs/models/
+ML_Experiments/outputs/processed/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+
+# ===== OS Generated =====
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== Logs =====
+*.log
+
+# ===== Secrets =====
+.env
+.env.*
+*.pem
+*.key

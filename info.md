@@ -18,3 +18,5 @@ Final dissertation -> Documents/
 Weekly progress -> Reports/
 
 One small recommendation: Don't create additional folders until you actually have enough files to justify them. You can always organize things later.
+
+
