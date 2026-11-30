@@ -1,24 +1,17 @@
-# ===== Python Bytecode =====
+# ===== Python Bytecode, Caches & Coverage =====
 __pycache__/
 *.py[cod]
 *$py.class
 *.pyo
 *.egg-info/
 *.egg
-# ===== Node / Web Dashboard =====
-node_modules/
-**/node_modules/
-dist/
-**/dist/
-.vite/
-**/vite.config.js.timestamp*
-
-# ===== Large Binary Telemetry & Feature Caches =====
-Development/backend/protocol_b_test_telemetry.npz
-results/features/*.npz
-
-# ===== Unrelated Documents =====
-Documents/*.pptx
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
 
 # ===== Virtual Environments =====
 venv/
@@ -30,15 +23,40 @@ ENV/
 .ipynb_checkpoints/
 profile_default/
 
-# ===== Dataset (large binary — do not track) =====
-Dataset/*.h5
-Dataset/*.csv
+# ===== Node / Frontend =====
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+.eslintcache
+**/vite.config.js.timestamp*
+*.local
 
-# ===== Generated Outputs (regenerable) =====
+# ===== Raw Datasets & Large External Caches =====
+*.h5
+Dataset/*.csv
 ML_Experiments/outputs/figures/
 ML_Experiments/outputs/metrics/
 ML_Experiments/outputs/models/
 ML_Experiments/outputs/processed/
+results/features/*.npz
+Development/backend/protocol_b_test_telemetry.npz
+Guide_Submission/06_Digital_Twin_Prototype/backend/protocol_b_test_telemetry.npz
+
+# ===== Unrelated Documents =====
+Documents/*.pptx
+
+# ===== Local Databases, Logs & Secrets =====
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+*.pem
+*.key
+credentials.json
 
 # ===== IDE / Editor =====
 .vscode/
@@ -56,12 +74,3 @@ ML_Experiments/outputs/processed/
 Thumbs.db
 ehthumbs.db
 Desktop.ini
-
-# ===== Logs =====
-*.log
-
-# ===== Secrets =====
-.env
-.env.*
-*.pem
-*.key
