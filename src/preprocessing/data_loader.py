@@ -21,11 +21,18 @@ import pandas as pd
 from sklearn.model_selection import StratifiedGroupKFold
 import h5py
 
-from signal_preprocessing import (
-    DEFAULT_16_CHANNELS,
-    load_and_preprocess_run
-)
-from feature_extraction import extract_multichannel_features
+try:
+    from .signal_preprocessing import (
+        DEFAULT_16_CHANNELS,
+        load_and_preprocess_run
+    )
+    from .feature_extraction import extract_multichannel_features
+except ImportError:
+    from signal_preprocessing import (
+        DEFAULT_16_CHANNELS,
+        load_and_preprocess_run
+    )
+    from feature_extraction import extract_multichannel_features
 
 # Protocol B Fixed Held-Out Test Set (10 runs = 20%)
 PROTOCOL_B_TEST_RUNS = [
@@ -43,7 +50,7 @@ PROTOCOL_B_TEST_RUNS = [
 
 
 def load_dataset_metadata(
-    csv_path: str = "ML_Experiments/outputs/metrics/dataset_records_metadata.csv"
+    csv_path: str = "results/metrics/dataset_records_metadata.csv"
 ) -> pd.DataFrame:
     """
     Loads dataset metadata and adds standardized categorical and integer class labels.

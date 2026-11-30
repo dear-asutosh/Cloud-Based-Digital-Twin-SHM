@@ -16,7 +16,7 @@ import h5py
 # Add parent directory to path so imports work cleanly
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
-from signal_preprocessing import (
+from src.preprocessing.signal_preprocessing import (
     apply_bandpass_filter,
     trim_boundary_transients,
     generate_windows,
@@ -24,12 +24,12 @@ from signal_preprocessing import (
     load_and_preprocess_run,
     DEFAULT_16_CHANNELS
 )
-from feature_extraction import (
+from src.preprocessing.feature_extraction import (
     extract_single_channel_features,
     extract_multichannel_features,
     FEATURE_NAMES_PER_CHANNEL
 )
-from data_loader import (
+from src.preprocessing.data_loader import (
     load_dataset_metadata,
     get_protocol_a_folds,
     get_protocol_b_split,
@@ -42,7 +42,7 @@ from data_loader import (
 )
 
 H5_PATH = "Dataset/data_100Hz.h5"
-METADATA_PATH = "ML_Experiments/outputs/metrics/dataset_records_metadata.csv"
+METADATA_PATH = "results/metrics/dataset_records_metadata.csv"
 
 
 class TestSignalPreprocessing(unittest.TestCase):

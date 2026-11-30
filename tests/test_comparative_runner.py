@@ -124,22 +124,13 @@ class TestComparativeRunner(unittest.TestCase):
         """Verify existence of all generated summary tables, metrics, and figures."""
         expected_files = [
             os.path.join(DIR_FINAL, "comparative_summary_table.csv"),
-            os.path.join(DIR_FINAL, "comparative_summary_metrics.json"),
             os.path.join(DIR_FINAL, "harmonized_latency_benchmarks.json"),
-            os.path.join(DIR_FINAL, "comparison_config.json"),
             os.path.join(DIR_FINAL, "executive_summary.txt"),
             os.path.join(DIR_FINAL, "reports", "comparative_summary_table.csv"),
             os.path.join(DIR_FINAL, "reports", "executive_summary.txt"),
             os.path.join(DIR_FINAL, "metrics", "comparative_summary_metrics.json"),
             os.path.join(DIR_FINAL, "config", "comparison_config.json"),
             os.path.join(DIR_FINAL, "benchmarks", "harmonized_latency_benchmarks.json"),
-            os.path.join(DIR_FINAL, "figures", "comparative_confusion_matrices.png"),
-            os.path.join(DIR_FINAL, "figures", "comparative_roc_curves.png"),
-            os.path.join(DIR_FINAL, "figures", "comparative_pr_curves.png"),
-            os.path.join(DIR_FINAL, "figures", "comparative_metrics_barchart.png"),
-            os.path.join(DIR_FINAL, "figures", "comparative_latency_barchart.png"),
-            os.path.join(DIR_FINAL, "figures", "comparative_fpr_vs_fnr.png"),
-            os.path.join(DIR_FINAL, "figures", "comparative_model_size.png"),
             os.path.join(DIR_FINAL, "figures", "fig1_comparative_confusion_matrices.png"),
             os.path.join(DIR_FINAL, "figures", "fig2_roc_curves_comparison.png"),
             os.path.join(DIR_FINAL, "figures", "fig3_pr_curves_comparison.png"),
@@ -176,7 +167,7 @@ class TestComparativeRunner(unittest.TestCase):
 
     def test_06_summary_metrics_numeric_bounds(self):
         """Verify metric values are mathematically valid."""
-        json_path = os.path.join(DIR_FINAL, "comparative_summary_metrics.json")
+        json_path = os.path.join(DIR_FINAL, "metrics", "comparative_summary_metrics.json")
         self.assertTrue(os.path.exists(json_path))
         with open(json_path, "r", encoding="utf-8") as f:
             full_json = json.load(f)
