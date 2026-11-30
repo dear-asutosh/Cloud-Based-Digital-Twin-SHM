@@ -117,19 +117,20 @@ The prototype pairs a **FastAPI** backend with a **React + Vite + Tailwind** das
 
 ### Quick Start
 
-```bash
-# Terminal 1 — Backend
-cd Development/backend
-pip install -r requirements.txt
-python main.py
-# → http://127.0.0.1:8000
+Just run the single startup script from the project root — it handles everything automatically:
 
-# Terminal 2 — Frontend
-cd Development/dashboard
-npm install
-npm run dev
-# → http://localhost:5173
+```bash
+./start.sh
 ```
+
+This will:
+- Create a Python virtual environment (first time only)
+- Install backend dependencies (first time only)
+- Start the **FastAPI backend** on `http://127.0.0.1:8000`
+- Install npm packages (first time only)
+- Start the **React dashboard** on `http://localhost:5173`
+
+> Press **Ctrl+C** to stop both servers cleanly.
 
 ---
 
