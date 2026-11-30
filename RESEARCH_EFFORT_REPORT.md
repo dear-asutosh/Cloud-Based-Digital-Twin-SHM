@@ -241,3 +241,4 @@ Every number, figure, and claim in this dissertation is reproducible from the so
 ---
 
 *This report was prepared to give the project guide a complete, transparent view of the research effort. For any questions about methodology, results, or the prototype, please refer to the full dissertation manuscript at `docs/dissertation/DISSERTATION.md` or run the live prototype using `./start.sh`.*
+
