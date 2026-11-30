@@ -1,0 +1,214 @@
+{
+  "experiment": "Phase 5 Controlled Random Forest Optimization - Independent Test Evaluation",
+  "partition": {
+    "n_train_runs": 40,
+    "n_test_runs": 10,
+    "n_train_windows": 10932,
+    "n_test_windows": 1370,
+    "n_features": 288
+  },
+  "optimized_rf": {
+    "best_params": {
+      "n_estimators": 300,
+      "min_samples_split": 5,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "max_depth": null,
+      "class_weight": "balanced"
+    },
+    "training_time_sec": 4.484274529999993,
+    "scaler_inside_pipeline": true,
+    "model_artifact_path": "04_Implementation/outputs/phase5_rf_optimization/rf_optimized_protocol_b.joblib",
+    "window_metrics": {
+      "accuracy": 0.7321167883211679,
+      "macro_precision": 0.555553795463186,
+      "macro_recall": 0.531800774390115,
+      "macro_f1": 0.5279405951934985,
+      "weighted_f1": 0.6965389167106861,
+      "healthy_recall_tnr": 0.16293929712460065,
+      "damaged_recall_tpr": 0.9006622516556292,
+      "healthy_fpr": 0.8370607028753994,
+      "damaged_fnr": 0.09933774834437085,
+      "roc_auc": 0.44837701494071175,
+      "pr_auc": 0.755840206019125,
+      "class_metrics": {
+        "healthy_class_0": {
+          "precision": 0.3269230769230769,
+          "recall": 0.16293929712460065,
+          "f1": 0.21748400852878466,
+          "support": 313
+        },
+        "damaged_class_1": {
+          "precision": 0.7841845140032949,
+          "recall": 0.9006622516556292,
+          "f1": 0.8383971818582122,
+          "support": 1057
+        }
+      },
+      "confusion_matrix": {
+        "TN": 51,
+        "FP": 262,
+        "FN": 105,
+        "TP": 952,
+        "matrix_raw": [
+          [
+            51,
+            262
+          ],
+          [
+            105,
+            952
+          ]
+        ]
+      },
+      "n_samples": 1370
+    },
+    "run_metrics": {
+      "accuracy": 0.7,
+      "macro_f1": 0.4117647058823529,
+      "confusion_matrix": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "n_runs": 10
+    },
+    "confounder_audit": {
+      "fpr_healthy_quiet": 0.6854838709677419,
+      "fpr_healthy_train": 0.9365079365079365,
+      "recall_damaged_quiet": 0.946524064171123,
+      "recall_damaged_train": 0.8487903225806451
+    },
+    "computational_performance": {
+      "model_loading_time_ms": {
+        "mean": 66.35841340000752,
+        "std": 10.865588679320625,
+        "median": 59.727240499910295,
+        "p95": 83.95847594993029,
+        "min": 55.90589300004467,
+        "max": 86.19673499993041,
+        "n_trials": 10
+      },
+      "pipeline_single_window_latency_ms": {
+        "mean": 42.01565333000553,
+        "std": 7.970694156766676,
+        "median": 38.651226500064695,
+        "p95": 52.77188650013609,
+        "min": 33.784804000106305,
+        "max": 82.60005000011006,
+        "n_trials": 500
+      },
+      "rf_model_single_window_latency_ms": {
+        "mean": 38.14305895399638,
+        "std": 5.3174894448392624,
+        "median": 35.88420199992015,
+        "p95": 48.56106939998881,
+        "min": 30.62371600003644,
+        "max": 61.5728919999583,
+        "n_trials": 500
+      },
+      "pipeline_batch_latency": {
+        "batch_size": 1370,
+        "total_ms_mean": 46.87186845999804,
+        "total_ms_median": 46.30869350000921,
+        "per_sample_ms_mean": 0.03421304267153142,
+        "per_sample_ms_median": 0.033801966058400884,
+        "n_trials": 50
+      },
+      "rf_model_batch_latency": {
+        "batch_size": 1370,
+        "total_ms_mean": 45.51396330001353,
+        "total_ms_median": 45.002738999983194,
+        "per_sample_ms_mean": 0.033221871021907684,
+        "per_sample_ms_median": 0.03284871459852788,
+        "n_trials": 50
+      },
+      "artifact_size": {
+        "bytes": 36038930,
+        "megabytes": 34.369401931762695
+      }
+    }
+  },
+  "baseline_rf_reference": {
+    "model_name": "RandomForest_ClassBalanced",
+    "source_file": "05_Experimental_Results/Evaluation_Metrics/phase2_rf_baseline/rf_baseline_metrics.json",
+    "window_metrics": {
+      "accuracy": 0.7328467153284671,
+      "macro_precision": 0.5553461044784936,
+      "macro_recall": 0.5311494040944139,
+      "macro_f1": 0.5268212033021165,
+      "weighted_f1": 0.6963820229344228,
+      "fpr": 0.8402555910543131,
+      "fnr": 0.09744560075685904,
+      "roc_auc": 0.4521356180159049,
+      "pr_auc": 0.762196124513661,
+      "class_metrics": {
+        "healthy_class_0": {
+          "precision": 0.32679738562091504,
+          "recall": 0.1597444089456869,
+          "f1": 0.2145922746781116,
+          "support": 313
+        },
+        "damaged_class_1": {
+          "precision": 0.7838948233360723,
+          "recall": 0.902554399243141,
+          "f1": 0.8390501319261213,
+          "support": 1057
+        }
+      },
+      "confusion_matrix": {
+        "TN": 50,
+        "FP": 263,
+        "FN": 103,
+        "TP": 954,
+        "matrix_raw": [
+          [
+            50,
+            263
+          ],
+          [
+            103,
+            954
+          ]
+        ]
+      },
+      "n_samples": 1370
+    },
+    "computational_performance": {
+      "training_time_sec": 3.7137341499328613,
+      "model_loading_time_ms": {
+        "mean": 59.106129398423946,
+        "std": 9.576434631983497,
+        "median": 55.149722000351176,
+        "min": 53.469704995222855,
+        "max": 84.41367899649777
+      },
+      "single_window_latency_ms": {
+        "mean": 37.677315478169476,
+        "std": 4.62816230863193,
+        "median": 35.79170650118613,
+        "p95": 47.679318596055964,
+        "min": 33.25810900423676,
+        "max": 56.24992700177245,
+        "n_trials": 500
+      },
+      "batch_latency": {
+        "batch_size": 1370,
+        "batch_time_total_ms_mean": 42.64322446048027,
+        "per_sample_latency_ms_mean": 0.031126441212029392,
+        "per_sample_latency_ms_median": 0.03265253321344566,
+        "per_sample_latency_ms_std": 0.0032701439785918695,
+        "n_trials": 50
+      },
+      "artifact_size": {
+        "bytes": 40586473,
+        "megabytes": 38.70627689361572
+      }
+    }
+  }
+}

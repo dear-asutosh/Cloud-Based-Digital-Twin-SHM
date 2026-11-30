@@ -1,0 +1,23 @@
+# Dissertation Project: Cloud-Based Digital Twinning for Structural Health Monitoring Using Random Forest
+# Python Dependencies (Tested on Python 3.10+ / Linux x86_64)
+
+# Core Scientific Computing & Signal Processing
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+h5py>=3.8.0
+
+# Conventional Machine Learning (Random Forest, SVM, XGBoost)
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+joblib>=1.3.0
+psutil>=5.9.0
+
+# Data Visualization & Reporting
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Prototype Integration Testing (optional, for tests/test_phase5_prototype.py)
+fastapi>=0.110.0
+httpx>=0.27.0
+
