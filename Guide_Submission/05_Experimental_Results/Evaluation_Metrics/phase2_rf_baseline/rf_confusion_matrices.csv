@@ -1,5 +1,0 @@
-Model,Level,TN,FP,FN,TP
-Random Forest (Class-Balanced),Window,50,263,103,954
-Random Forest (Run-Balanced),Window,44,269,102,955
-Random Forest (Class-Balanced),Run,0,2,1,7
-Random Forest (Run-Balanced),Run,0,2,1,7
