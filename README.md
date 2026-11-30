@@ -27,10 +27,10 @@ This dissertation investigates **vibration-based Structural Health Monitoring (S
 The core research question: *Can an interpretable, low-cost ML classifier (Random Forest) reliably detect structural damage from raw vibration sensor data, without temporal data leakage, and serve predictions through a live cloud-hosted Digital Twin?*
 
 **Key Findings:**
-- Random Forest (`ClassBalanced`) achieves **73.28% window-level accuracy** and **84.03% damage recall** under a strict, leakage-free run-disjoint evaluation protocol (Protocol B)
+- Random Forest (`ClassBalanced`) achieves **73.28% window-level accuracy** (**52.68% Macro-F1**, **90.26% damaged recall**) under a strict, leakage-free run-disjoint evaluation protocol (Protocol B)
 - Transverse (Y-axis) channels contribute **36.60%** of Gini importance despite being only 25% of sensors
 - Spectral features dominate with **45.93%** importance; top feature: `AG05-y_spectral_spread`
-- XGBoost achieves highest accuracy (78.61%) but at **210× the model size** of the RF baseline
+- XGBoost achieves the highest accuracy (**78.61%**, **54.94% Macro-F1**) at a **~233× smaller model size** (`0.17 MB` vs. `38.71 MB`), but generates more healthy-structure false alarms (**86.58% FPR** vs. **84.03%** for RF and **57.19%** for SVM)
 - A live FastAPI + React Digital Twin prototype demonstrates real-time damage detection
 
 ---
@@ -93,14 +93,14 @@ Cloud-Based-Digital-Twin-SHM/
 
 ## 📊 Experimental Results Summary
 
-| Model | Window Accuracy | Damage Recall | FPR | Model Size | Inference |
-|---|---|---|---|---|---|
-| **Random Forest (ClassBalanced)** | 73.28% | 84.03% | 15.97% | 38.71 MB | 35.47 ms |
-| Random Forest (RunBalanced) | 72.89% | 82.11% | 17.89% | 38.71 MB | 35.47 ms |
-| SVM (RBF) | 76.38% | 83.46% | 16.54% | 46.23 MB | 42.18 ms |
-| **XGBoost** | **78.61%** | 86.58% | 13.42% | **0.17 MB** | **0.36 ms** |
+| Model | Window Accuracy | Macro-F1 | Damaged Recall (TPR) | Healthy FPR | Model Size | Inference (Pipeline) |
+|---|---|---|---|---|---|---|
+| **Random Forest (ClassBalanced)** | 73.28% | 52.68% | 90.26% | 84.03% | 38.71 MB | 35.47 ms |
+| Random Forest (RunBalanced) | 72.92% | 51.45% | 90.35% | 85.94% | 39.66 MB | 35.48 ms |
+| SVM (RBF) | 61.97% | 53.63% | 67.64% | **57.19%** | 18.10 MB | 1.71 ms |
+| **XGBoost** | **78.61%** | **54.94%** | **97.92%** | 86.58% | **0.17 MB** | **0.36 ms** |
 
-> Primary model: **Random Forest (ClassBalanced)** — selected for interpretability, balanced performance, and leakage-free Protocol B validation.
+> **Primary model:** **Random Forest (ClassBalanced)** — selected for interpretability, balanced Protocol B validation, and lower healthy-structure false alarms than XGBoost (which misses fewer damaged windows at the cost of a higher FPR). Full metrics are in [`results/phase3_comparative/final_comparison/comparative_summary_table.csv`](results/phase3_comparative/final_comparison/comparative_summary_table.csv).
 
 All figures and detailed metric breakdowns are in [`results/`](results/).
 
@@ -131,6 +131,8 @@ This will:
 - Start the **React dashboard** on `http://localhost:5173`
 
 > Press **Ctrl+C** to stop both servers cleanly.
+>
+> **Note:** `start.sh` requires `Development/backend/protocol_b_test_telemetry.npz` (excluded from Git due to file size). Ensure this file is present locally before running.
 
 ---
 

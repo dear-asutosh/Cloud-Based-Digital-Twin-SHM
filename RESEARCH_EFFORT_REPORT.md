@@ -110,14 +110,14 @@ Each model required separate implementation, hyperparameter selection, and integ
 
 ### Primary Results Table (Protocol B, Locked Test Set)
 
-| Model | Window Accuracy | Damage Recall | FPR | Model Size | Inference |
-|---|---|---|---|---|---|
-| **RF (ClassBalanced)** | 73.28% | **84.03%** | 15.97% | 38.71 MB | 35.47 ms |
-| RF (RunBalanced) | 72.89% | 82.11% | 17.89% | 38.71 MB | 35.47 ms |
-| SVM (RBF) | 76.38% | 83.46% | 16.54% | 46.23 MB | 42.18 ms |
-| XGBoost | **78.61%** | 86.58% | 13.42% | **0.17 MB** | **0.36 ms** |
+| Model | Window Accuracy | Macro-F1 | Damaged Recall (TPR) | Healthy FPR | Model Size | Inference (Pipeline) |
+|---|---|---|---|---|---|---|
+| **RF (ClassBalanced)** | 73.28% | 52.68% | 90.26% | 84.03% | 38.71 MB | 35.47 ms |
+| RF (RunBalanced) | 72.92% | 51.45% | 90.35% | 85.94% | 39.66 MB | 35.48 ms |
+| SVM (RBF) | 61.97% | 53.63% | 67.64% | **57.19%** | 18.10 MB | 1.71 ms |
+| XGBoost | **78.61%** | **54.94%** | **97.92%** | 86.58% | **0.17 MB** | **0.36 ms** |
 
-> **Why Random Forest is the primary model:** Despite XGBoost's slightly higher accuracy, Random Forest was selected as the primary research model because (1) it produces fully explainable feature importance, (2) it performs comparably under the stricter Protocol B evaluation, and (3) it demonstrates that an interpretable, field-deployable model can achieve reliable damage detection without deep learning.
+> **Why Random Forest is the primary model:** Higher accuracy alone does not make a better SHM model — XGBoost misses fewer damaged windows (97.92% recall), but generates more healthy-structure false alarms (86.58% FPR vs. 84.03% for RF and 57.19% for SVM). Random Forest was selected as the primary research model because (1) it produces fully explainable feature importance, (2) it maintains a better false-alarm trade-off than XGBoost under Protocol B, and (3) it demonstrates that an interpretable, field-deployable model can achieve reliable damage detection without deep learning.
 
 ### Key Discoveries
 

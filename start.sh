@@ -14,6 +14,13 @@ echo ""
 echo "[1/2] Setting up backend..."
 cd "$BACKEND"
 
+# Verify telemetry artifact exists (excluded from git due to size)
+if [ ! -f "protocol_b_test_telemetry.npz" ]; then
+    echo "  ❌ Missing Development/backend/protocol_b_test_telemetry.npz"
+    echo "     This file is excluded from Git due to size. Please place or regenerate it before starting."
+    exit 1
+fi
+
 # Create venv if not already created
 if [ ! -d "venv" ]; then
     echo "  Creating virtual environment..."
